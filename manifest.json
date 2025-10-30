@@ -3,6 +3,6 @@
   "modules": "src",
   "entry_points": "src/CC/ConstL/Copilot/MAn.java",
   "priority": "",
-  "repo_urls": "https://github.com/Conscience-Constellator/",
+  "repo_urls": "https://github.com/Conscience-Constellator/Copilot_Graph",
   "notes": ""
 }
